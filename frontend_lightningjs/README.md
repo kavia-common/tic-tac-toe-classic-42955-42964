@@ -2,8 +2,9 @@
 
 ### lightningjs
 
-
 Welcome to the _lightningjs_ Lightning 3 Blits App!
+
+This project includes a fully functional Tic Tac Toe game with a Modern "Ocean Professional" theme and retro accents.
 
 ### Getting started
 
@@ -29,7 +30,10 @@ Run your App in development mode:
 npm run dev
 ```
 
-This command uses Vite to fire up a local server, with Hot Reloading support. Visit the provided link in your web browser to see the App in action.
+- The dev server runs on port 3000 (configured in vite.config.js).
+- No backend or network calls are required. Any VITE_* env variables are ignored unless used elsewhere.
+
+Visit http://localhost:3000/ to see the app.
 
 #### Build the App for production
 
@@ -41,6 +45,12 @@ npm run build
 
 This will create a production version of the app in the `dist` folder.
 
+### Controls
+
+- Arrow keys / D-pad: move focus across cells
+- Enter / OK: place mark on focused cell; when game is over, Enter on Restart resets the board
+- Down (after game over): focuses Restart
+- Back: toggles focus to Restart when game is over
 
 ### Resources
 
